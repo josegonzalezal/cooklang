@@ -1,0 +1,42 @@
+---
+servings: 2
+description: |
+    3-day starter plan built from your Kickstart pack. Swap anything —
+    each line points at a recipe in this pack; add days or your own recipes.
+---
+
+== Day 1 (2026-12-03) ==
+
+Breakfast: \
+- @./Breakfast/Omelette Soufflé{2%servings}
+
+Lunch: \
+- @./Lunch/Carnitas Burrito{}
+
+Dinner: \
+- @./Dinner/Duck Breast{} \
+- @./Sides & Drinks/Crab Rangoon{}
+
+== Day 2 (2026-12-04) ==
+
+Breakfast: \
+- @./Breakfast/Croque Madame{2%servings}
+
+Lunch: \
+- @./Lunch/Monte Cristo Panini{}
+
+Dinner: \
+- @./Dinner/Mussels Fra Diavolo{} \
+- @./Sides & Drinks/Mixed Tempura{}
+
+== Day 3 (2026-12-05) ==
+
+Breakfast: \
+- @./Breakfast/Breakfast Gorditas{2%servings}
+
+Lunch: \
+- @./Lunch/Falafel Pita{}
+
+Dinner: \
+- @./Dinner/Fried Calamari Dinner{} \
+- @./Sides & Drinks/Potato Chips{}
