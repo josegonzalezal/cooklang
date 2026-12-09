@@ -1,16 +1,23 @@
-# Personal Cooklang Collection
+# Your cook.md Recipe Pack
 
-This repository stores personal recipes in plain-text [Cooklang](https://cooklang.org) (`.cook`) format without proprietary lock-in, accessible from any text editor or local tooling.
+Every recipe in this pack is a plain-text file in [Cooklang](https://cooklang.org),
+an open format for recipes. The files are yours — readable in any text
+editor, with no app lock-in.
 
-## Structure
+## What's inside
 
-- `Breakfast/`, `Dessert/`, `Dinner/`, `Lunch/`, `Sides & Drinks/` — recipes stored as individual `.cook` files
-- `Plans/This Week.menu` — meal plan referencing recipes in the collection
-- `config/aisle.conf` — supermarket aisle configuration used to group shopping-list ingredients
+- `Breakfast/`, `Dessert/`, `Dinner/`, `Lunch/`, `Sides & Drinks/` — your recipes, one `.cook` file each
+- `Plans/This Week.menu` — a starter meal plan pointing at recipes in this pack
+- `config/aisle.conf` — groups shopping-list ingredients by supermarket aisle; edit it to match your store
 
-## References
+## Where to go next
 
-- **Cook Editor** — <https://cook.md/editor>
-- **Cooklang Mobile Apps** — <https://cooklang.org/app/>
-- **Cooklang Specification** — <https://cooklang.org/docs/spec/>
-- **Documentation & Help** — <https://cook.md/help>
+1. **Open this folder in Cook Editor** — <https://cook.md/editor>. Browse
+   recipes, edit the meal plan and generate an aisle-ordered shopping list.
+2. **Take it mobile** — the Cooklang app for iOS and Android syncs this
+   folder to your phone: <https://cooklang.org/app/>.
+3. **Learn the format** — the Cooklang syntax takes five minutes:
+   <https://cooklang.org/docs/spec/>.
+4. **Questions?** — help and guides live at <https://cook.md/help>.
+
+Happy cooking!
