@@ -1,4 +1,4 @@
-# My cook.md Recipe Pack
+# Your cook.md Recipe Pack
 
 Every recipe in this pack is a plain-text file in [Cooklang](https://cooklang.org),
 an open format for recipes. The files are yours — readable in any text
